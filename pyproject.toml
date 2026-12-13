@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zsdetect"
+version = "0.1.0"
+description = "Zero-shot detection of LLM-generated text (Fast-DetectGPT, Binoculars, likelihood, rank, entropy)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Himani Sharma"}]
+dependencies = ["numpy", "torch", "transformers", "scikit-learn"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+zsdetect = "zsdetect.cli:main"
+
+[tool.setuptools]
+packages = ["zsdetect"]
